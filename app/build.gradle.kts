@@ -13,12 +13,12 @@ val keystore = Properties().apply {
 }
 
 android {
-    namespace = "com.pg.privacyguard"
+    namespace = "com.pg.privacygaurd"
     compileSdk = 37
 
     defaultConfig {
         // Never change after the first Play upload.
-        applicationId = "com.pg.privacyguard"
+        applicationId = "com.pg.privacygaurd"
         minSdk = 26
         targetSdk = 36
         // Raise versionCode by 1 before every Play upload.
